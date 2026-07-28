@@ -1,0 +1,15 @@
+{
+  "name": "blackkcold-sdd-skill",
+  "version": "2.3.0",
+  "description": "SDD (Spec-Driven Development) — A compact, safety-gated workflow for AI coding agents",
+  "author": "杨昊燃",
+  "repository": "https://github.com/blackkcold/sdd-skill",
+  "license": "MIT",
+  "skills": [
+    {
+      "name": "sdd",
+      "description": "Execute Spec-Driven Development with minimal changes, cross-checking, and risk reporting. Use for new features, bug fixes, demos, refactors, audits, mid-session recovery, or when scope control and safety boundaries are needed.",
+      "triggers": ["sdd", "spec driven", "delta card", "scope control", "安全审计", "规格驱动", "需求分析"]
+    }
+  ]
+}
