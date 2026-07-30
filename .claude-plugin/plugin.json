@@ -2,7 +2,7 @@
   "name": "blackkcold-sdd-skill",
   "version": "2.3.0",
   "description": "SDD (Spec-Driven Development) — A compact, safety-gated workflow for AI coding agents",
-  "author": "杨昊燃",
+  "author": "blackkcold",
   "repository": "https://github.com/blackkcold/sdd-skill",
   "license": "MIT",
   "skills": [
