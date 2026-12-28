@@ -7,6 +7,10 @@
 
 A compact, safety-gated workflow that turns unclear or risky coding requests into **controlled, verifiable changes**. Works with any agentskills.io-compatible AI coding agent: Claude Code, OpenCode, OpenAI Codex, Gemini CLI, and more.
 
+**规范驱动开发（Spec-Driven Development / SDD）**：用于 AI 编程助手的轻量工作流。先澄清目标与约束、收集证据，再做最小安全变更、运行验证并报告结果。适合需求分析、缺陷修复、重构和只读安全审计。
+
+Use the [standard skill file: `sdd/SKILL.md`](sdd/SKILL.md) to inspect the workflow. For a compatible coding-agent harness, install the complete `sdd/` skill folder according to that harness's documented discovery path; do not run a release or modify a project merely to discover the skill.
+
 ## What It Does
 
 SDD (Spec-Driven Development) adds a lightweight process layer to AI coding sessions:
