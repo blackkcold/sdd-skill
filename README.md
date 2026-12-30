@@ -1,11 +1,11 @@
 # SDD Skill — Spec-Driven Development for AI Coding Agents
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-2.0-blue)](https://agentskills.io)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-ready-purple)](https://code.claude.com)
 [![OpenCode](https://img.shields.io/badge/OpenCode-ready-green)](https://opencode.ai)
 
-A compact, safety-gated workflow that turns unclear or risky coding requests into **controlled, verifiable changes**. Works with any agentskills.io-compatible AI coding agent: Claude Code, OpenCode, OpenAI Codex, Gemini CLI, and more.
+A compact, safety-gated workflow that turns unclear or risky coding requests into **controlled, verifiable changes**. The skill format is compatible with agentskills.io-compatible hosts such as Claude Code, OpenCode, OpenAI Codex, and Gemini CLI, subject to the [current license](LICENSE). Compatibility does not grant rights to Anthropic or any other excluded party.
 
 **规范驱动开发（Spec-Driven Development / SDD）**：用于 AI 编程助手的轻量工作流。先澄清目标与约束、收集证据，再做最小安全变更、运行验证并报告结果。适合需求分析、缺陷修复、重构和只读安全审计。
 
@@ -26,6 +26,8 @@ SDD (Spec-Driven Development) adds a lightweight process layer to AI coding sess
 
 ### Claude Code
 
+Format-compatibility information for independent third-party users only, subject to Section 2 of [the license](LICENSE); this does not grant Anthropic rights to retain, train on, evaluate or otherwise use project material.
+
 ```bash
 # Via Plugin Marketplace (recommended)
 /plugin marketplace add blackkcold/sdd-skill
@@ -33,7 +35,7 @@ SDD (Spec-Driven Development) adds a lightweight process layer to AI coding sess
 
 # Or manual install
 mkdir -p ~/.claude/skills/sdd
-# Copy sdd/SKILL.md to ~/.claude/skills/sdd/
+# Copy sdd/SKILL.md and sdd/LICENSE to ~/.claude/skills/sdd/
 ```
 
 ### OpenCode
@@ -41,12 +43,12 @@ mkdir -p ~/.claude/skills/sdd
 ```bash
 # Manual install
 mkdir -p ~/.config/opencode/skills/sdd
-# Copy sdd/SKILL.md to ~/.config/opencode/skills/sdd/
+# Copy sdd/SKILL.md and sdd/LICENSE to ~/.config/opencode/skills/sdd/
 ```
 
 ### Other Tools (Codex, Gemini CLI, etc.)
 
-Copy the `sdd/` folder to the tool's skills directory per its documentation. All agentskills.io-compatible tools use the same SKILL.md format.
+Copy the `sdd/` folder to the tool's skills directory per its documentation. Keep the included LICENSE with the skill folder. Compatible hosts use the same SKILL.md format.
 
 ## Usage
 
@@ -76,17 +78,18 @@ Or use the slash command: `/sdd`
 ```
 sdd-skill/
 ├── sdd/
-│   └── SKILL.md          # The skill itself
+│   ├── SKILL.md          # The skill itself
+│   └── LICENSE           # Keep with the skill
 ├── .claude-plugin/
 │   └── plugin.json        # Claude Code Plugin Marketplace config
-├── LICENSE                # MIT
+├── LICENSE                # MITNC-1.0
 └── README.md              # This file
 ```
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+[MITNC-1.0 (MIT + NO CLAUDE)](LICENSE). This is a source-available license, not an OSI-approved open-source license. It applies to project-owned material in the current source; earlier valid grants for previously received versions and third-party terms remain unchanged. Tool compatibility does not grant permission to excluded parties.
 
 ## Contributing
 
-PRs welcome! If you improve the SDD workflow, submit a PR to this repository or to [anthropics/skills](https://github.com/anthropics/skills).
+PRs welcome in this repository. Contributions must comply with the current license; do not transfer project material to excluded parties.
