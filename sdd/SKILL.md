@@ -7,7 +7,7 @@ description: >
   Triggers: "sdd", "spec driven", "delta card", "scope control", "安全审计",
   "规格驱动", "需求分析", "sdd full", "完整流程", "六阶段", "新项目启动".
   Use "sdd full" or mode "full" for six-phase gated workflow with constitution.
-license: MIT
+license: LicenseRef-MITNC-1.0
 compatibility: opencode, claude-code, codex, gemini-cli
 metadata:
   version: "2.3.0"
